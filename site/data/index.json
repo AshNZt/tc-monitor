@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:27:52+00:00",
+ "generated_at": "2026-12-01T08:35:06+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -429,10 +429,10 @@
      "name": "Facebook Community Guidelines",
      "service": "Facebook",
      "tracked_since": "2022-10-28T18:30:09Z",
-     "last_change": "2026-10-30T00:32:44Z",
-     "last_substantive_change": "2026-10-30T00:32:44Z",
-     "versions": 205,
-     "substantive_changes": 72,
+     "last_change": "2026-12-01T00:32:43Z",
+     "last_substantive_change": "2026-12-01T00:32:43Z",
+     "versions": 206,
+     "substantive_changes": 73,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Facebook/Community%20Guidelines.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Facebook/Community%20Guidelines.md"
@@ -568,10 +568,10 @@
      "name": "Instagram Community Guidelines",
      "service": "Instagram",
      "tracked_since": "2022-07-11T14:59:05Z",
-     "last_change": "2026-10-30T00:40:25Z",
-     "last_substantive_change": "2026-10-30T00:40:25Z",
-     "versions": 379,
-     "substantive_changes": 67,
+     "last_change": "2026-12-01T00:40:22Z",
+     "last_substantive_change": "2026-12-01T00:40:22Z",
+     "versions": 380,
+     "substantive_changes": 68,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Instagram/Community%20Guidelines.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Instagram/Community%20Guidelines.md"
@@ -818,35 +818,35 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-11-30T19:03:26Z",
+   "last_source_commit": "2026-12-01T07:03:23Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-11-30T19:03:26Z",
+   "last_source_commit": "2026-12-01T07:03:23Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-11-30T19:03:26Z",
+   "last_source_commit": "2026-12-01T07:03:23Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-11-30T13:33:32Z",
+   "last_source_commit": "2026-12-01T01:30:40Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-11-30T13:10:53Z",
+   "last_source_commit": "2026-12-01T01:09:19Z",
    "age_days": 0,
    "stale": false
   }
