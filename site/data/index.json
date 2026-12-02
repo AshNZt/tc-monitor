@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T08:35:06+00:00",
+ "generated_at": "2026-12-02T02:58:00+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -414,10 +414,10 @@
      "name": "Facebook Commercial Terms",
      "service": "Facebook",
      "tracked_since": "2022-07-11T14:58:21Z",
-     "last_change": "2026-11-06T00:31:58Z",
-     "last_substantive_change": "2026-11-06T00:31:58Z",
-     "versions": 14,
-     "substantive_changes": 9,
+     "last_change": "2026-12-02T00:31:53Z",
+     "last_substantive_change": "2026-12-02T00:31:53Z",
+     "versions": 15,
+     "substantive_changes": 10,
      "declared_dates": [
       "March 6, 2024"
      ],
@@ -818,67 +818,40 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-01T07:03:23Z",
+   "last_source_commit": "2026-12-01T19:08:32Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-01T07:03:23Z",
+   "last_source_commit": "2026-12-01T19:08:32Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-01T07:03:23Z",
+   "last_source_commit": "2026-12-02T01:10:07Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-01T01:30:40Z",
+   "last_source_commit": "2026-12-02T01:33:11Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-01T01:09:19Z",
+   "last_source_commit": "2026-12-02T01:10:07Z",
    "age_days": 0,
    "stale": false
   }
  ],
- "upcoming": [
-  {
-   "effective": "2026-11-20",
-   "sentence": "We recently shared a preview of updated Commercial Terms. These updates are on hold. The existing Commercial Terms remain in effect until further notice.",
-   "link": null,
-   "link_text": null,
-   "first_seen": "2026-10-01T00:31:58Z",
-   "date_history": [
-    {
-     "date": "2026-10-30",
-     "seen": "2026-10-01T00:31:58Z",
-     "change": "2026-10-01--meta--facebook--commercial-terms--c2e2067"
-    },
-    {
-     "date": "2026-11-20",
-     "seen": "2026-10-23T00:32:00Z",
-     "change": "2026-10-23--meta--facebook--commercial-terms--ac71532"
-    }
-   ],
-   "status": "on_hold",
-   "held_since": "2026-11-06T00:31:58Z",
-   "held_change": "2026-11-06--meta--facebook--commercial-terms--b0799dd",
-   "platform": "meta",
-   "platform_name": "Meta",
-   "doc_id": "meta--facebook--commercial-terms",
-   "document": "Facebook Commercial Terms"
-  }
- ],
+ "upcoming": [],
  "topics": [
   {
    "id": "ai",
