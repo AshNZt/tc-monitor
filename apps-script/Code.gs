@@ -45,7 +45,7 @@ function setup() {
     .atHour(hour)
     .inTimezone('Europe/Brussels')
     .create();
-  Logger.log('Done: the digest will be sent every Monday between %s:00 and %s:00, Brussels time.', hour, hour + 1);
+  Logger.log('Done: the digest will be sent every Monday between ' + hour + ':00 and ' + (hour + 1) + ':00, Brussels time.');
   if (!setting_('MAIL_TO')) Logger.log('Remember to set MAIL_TO in Project Settings > Script properties.');
   if (!setting_('GEMINI_API_KEY')) Logger.log('GEMINI_API_KEY is not set: emails will be sent without the AI summary.');
 }
@@ -68,7 +68,7 @@ function send_(recipients, isTest) {
     Logger.log('No changes this week, nothing sent.');
     return;
   }
-  const ai = aiSummary_(digest);
+  const ai = aiSummary_(digest, isTest);
   const stale = staleNote_(digest);
   const me = Session.getEffectiveUser().getEmail();
   const options = {
@@ -129,19 +129,21 @@ function labels_() {
   return LABELS[setting_('SUMMARY_LANGUAGE').toLowerCase()] || LABELS.english;
 }
 
-function aiSummary_(digest) {
+function aiSummary_(digest, isTest) {
   const key = setting_('GEMINI_API_KEY');
   if (!key) return { html: '', text: '', status: 'not configured' };
   if (!digest.count) return { html: '', text: '', status: 'no changes' };
   try {
-    return renderSummary_(askGemini_(key, prompt_(digest)), 'ok');
+    const r = askGemini_(key, prompt_(digest));
+    return renderSummary_(r.out, 'ok (' + r.model + ')');
   } catch (e) {
     Logger.log('AI summary failed: %s', e.message);
     const L = labels_();
+    const why = isTest ? ' [Test only, reason: ' + e.message.slice(0, 300) + ']' : '';
     return {
       html: '<div style="padding:10px 14px;margin-bottom:14px;background:#f6f7fb;border:1px solid #e5e8f0;' +
-        'border-radius:8px;font-size:13px;color:#676d80">' + esc_(L.failed) + '</div>',
-      text: L.failed,
+        'border-radius:8px;font-size:13px;color:#676d80">' + esc_(L.failed + why) + '</div>',
+      text: L.failed + why,
       status: 'failed (' + e.message + ')',
     };
   }
@@ -168,73 +170,114 @@ function prompt_(digest) {
     '- "headline": one sentence, at most 25 words, on the most important development of the week.',
     '- Write the headline and the bullet text in ' + setting_('SUMMARY_LANGUAGE') + '. No legal advice, no marketing tone, no markdown.',
     '',
+    'Answer with JSON only, in this shape:',
+    '{"headline": "...", "bullets": [{"action": "added|modified|removed|mixed", "major": true, "platform": "...", "document": "...", "text": "..."}]}',
+    '',
     'Changes this week:',
     facts + announced,
   ].join('\n');
 }
 
-function askGemini_(key, prompt) {
-  const body = {
-    contents: [{ role: 'user', parts: [{ text: prompt }] }],
-    generationConfig: {
-      temperature: 0.2,
-      responseMimeType: 'application/json',
-      responseSchema: {
+const SCHEMA = {
+  type: 'OBJECT',
+  properties: {
+    headline: { type: 'STRING' },
+    bullets: {
+      type: 'ARRAY',
+      items: {
         type: 'OBJECT',
         properties: {
-          headline: { type: 'STRING' },
-          bullets: {
-            type: 'ARRAY',
-            items: {
-              type: 'OBJECT',
-              properties: {
-                action: { type: 'STRING', enum: ['added', 'modified', 'removed', 'mixed'] },
-                major: { type: 'BOOLEAN' },
-                platform: { type: 'STRING' },
-                document: { type: 'STRING' },
-                text: { type: 'STRING' },
-              },
-              required: ['action', 'major', 'platform', 'document', 'text'],
-            },
-          },
+          action: { type: 'STRING', enum: ['added', 'modified', 'removed', 'mixed'] },
+          major: { type: 'BOOLEAN' },
+          platform: { type: 'STRING' },
+          document: { type: 'STRING' },
+          text: { type: 'STRING' },
         },
-        required: ['headline', 'bullets'],
+        required: ['action', 'major', 'platform', 'document', 'text'],
       },
     },
-  };
-  let model = setting_('GEMINI_MODEL');
+  },
+  required: ['headline', 'bullets'],
+};
+
+/** Tries the configured model, then the current Flash models available to this key. */
+function askGemini_(key, prompt) {
+  const tried = [];
+  let models = [setting_('GEMINI_MODEL')];
+  let listed = false;
+  const errors = [];
+  while (models.length && tried.length < 4) {
+    const model = models.shift();
+    if (tried.indexOf(model) >= 0) continue;
+    tried.push(model);
+    const r = callModel_(key, model, prompt);
+    if (r.out) return { out: r.out, model: model };
+    errors.push(model + ': ' + r.error);
+    Logger.log('Gemini %s failed: %s', model, r.error);
+    if (r.fatal) break;
+    if (!listed) {
+      listed = true;
+      try { models = models.concat(flashModels_(key)); } catch (e) { errors.push(e.message); }
+    }
+  }
+  throw new Error(errors.join(' | ') || 'no Gemini model answered');
+}
+
+/** One model: with the JSON schema, then without it if the schema is refused; one retry when busy. */
+function callModel_(key, model, prompt) {
+  let useSchema = true;
   for (let attempt = 1; attempt <= 3; attempt++) {
+    const config = { temperature: 0.2, responseMimeType: 'application/json' };
+    if (useSchema) config.responseSchema = SCHEMA;
     const res = UrlFetchApp.fetch(API + 'models/' + encodeURIComponent(model) + ':generateContent', {
       method: 'post',
       contentType: 'application/json',
       headers: { 'x-goog-api-key': key },
-      payload: JSON.stringify(body),
+      payload: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: config }),
       muteHttpExceptions: true,
     });
     const code = res.getResponseCode();
+    const body = res.getContentText();
+    let message = body.slice(0, 300);
+    try { message = JSON.parse(body).error.message || message; } catch (e) { /* not JSON */ }
     if (code === 200) {
-      const data = JSON.parse(res.getContentText());
-      const parts = (((data.candidates || [])[0] || {}).content || {}).parts || [];
-      const text = parts.filter((p) => p.text && !p.thought).map((p) => p.text).join('');
-      const out = JSON.parse(text);
-      if (!out.headline || !Array.isArray(out.bullets) || !out.bullets.length) throw new Error('empty answer');
-      return out;
+      try {
+        return { out: parseAnswer_(body) };
+      } catch (e) {
+        if (attempt < 2) continue;
+        return { error: 'unreadable answer (' + e.message + ')' };
+      }
     }
-    if (code === 404 && attempt === 1) {          // model renamed or retired: pick the current Flash model
-      model = currentFlashModel_(key);
-      Logger.log('Model %s not found, using %s. Set GEMINI_MODEL to keep it.', setting_('GEMINI_MODEL'), model);
+    if (code === 400 && useSchema && /schema|enum|response_?schema|generation_?config/i.test(message)) {
+      useSchema = false;                                 // older or newer models may refuse the schema
       continue;
     }
-    if ((code === 429 || code >= 500) && attempt < 3) {
-      Utilities.sleep(20000 * attempt);
+    if (code === 401 || code === 403 || (code === 400 && /api key/i.test(message))) {
+      return { error: 'the API key was refused (HTTP ' + code + '): ' + message, fatal: true };
+    }
+    if ((code === 429 || code >= 500) && attempt === 1 && !/limit: 0|free_tier/i.test(message)) {
+      Utilities.sleep(15000);                            // busy: wait once, then try another model
       continue;
     }
-    throw new Error('Gemini HTTP ' + code + ': ' + res.getContentText().slice(0, 200));
+    return { error: 'HTTP ' + code + ': ' + message };
   }
-  throw new Error('Gemini did not answer');
+  return { error: 'no answer' };
 }
 
-function currentFlashModel_(key) {
+function parseAnswer_(body) {
+  const data = JSON.parse(body);
+  const cand = (data.candidates || [])[0];
+  if (!cand) throw new Error('no candidates' + (data.promptFeedback ? ' (' + JSON.stringify(data.promptFeedback) + ')' : ''));
+  const parts = (cand.content || {}).parts || [];
+  const text = parts.filter((p) => p.text && !p.thought).map((p) => p.text).join('')
+    .replace(/^\s*```(json)?/i, '').replace(/```\s*$/, '');
+  const out = JSON.parse(text);
+  if (!out.headline || !Array.isArray(out.bullets) || !out.bullets.length) throw new Error('empty answer');
+  return out;
+}
+
+/** Flash models this key can use, newest stable first, then previews, then Flash-Lite. */
+function flashModels_(key) {
   const res = UrlFetchApp.fetch(API + 'models?pageSize=1000', {
     headers: { 'x-goog-api-key': key }, muteHttpExceptions: true,
   });
@@ -243,10 +286,9 @@ function currentFlashModel_(key) {
   const names = (JSON.parse(res.getContentText()).models || [])
     .filter((m) => (m.supportedGenerationMethods || []).indexOf('generateContent') >= 0)
     .map((m) => m.name.replace(/^models\//, ''))
-    .filter((n) => /flash/.test(n) && !/lite|image|tts|audio|live|thinking|exp/.test(n));
-  if (!names.length) throw new Error('no Gemini Flash model available for this key');
-  const stable = names.filter((n) => !/preview/.test(n));
-  return (stable.length ? stable : names).sort((a, b) => version(b) - version(a) || a.length - b.length)[0];
+    .filter((n) => /flash/.test(n) && !/image|tts|audio|live|thinking|exp/.test(n));
+  const rank = (n) => (/lite/.test(n) ? 2 : 0) + (/preview/.test(n) ? 1 : 0);
+  return names.sort((a, b) => rank(a) - rank(b) || version(b) - version(a) || a.length - b.length).slice(0, 3);
 }
 
 function renderSummary_(out, status) {
