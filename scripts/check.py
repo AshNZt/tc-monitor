@@ -54,6 +54,13 @@ if main is not None:
     dates = [c["date"] for c in main]
     check(dates == sorted(dates, reverse=True), "changes.json is not sorted newest first")
 
+# the weekly email data read by the Apps Script
+digest = load("digest.json")
+if digest is not None:
+    for key in ("generated", "subject", "html", "text", "changes"):
+        check(key in digest, f"digest.json: missing '{key}'")
+    check("<!--AI_SUMMARY-->" in digest.get("html", ""), "digest.json: html has no AI summary placeholder")
+
 # the site code must at least be present
 for f in ("index.html", "app.js", "style.css"):
     check((ROOT / "site" / f).exists() and (ROOT / "site" / f).stat().st_size > 500, f"site/{f} missing or empty")

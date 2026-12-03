@@ -44,8 +44,10 @@ jobs:
       - name: Build data from Open Terms Archive
         run: python scripts/build.py
 
-      - name: Build RSS feed
-        run: python scripts/digest.py feed
+      - name: Build RSS feed and weekly email data
+        run: |
+          python scripts/digest.py feed
+          python scripts/digest.py json
 
       - name: Check the data and the site before publishing
         run: |

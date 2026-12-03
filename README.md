@@ -43,7 +43,9 @@ Topics (AI, Minors, Personal data, etc.) are assigned from keywords in `scripts/
 | `sources.yaml` | Platforms and documents monitored, author, site URL, email settings |
 | `scripts/build.py` | Builds all data for the site (about 3 to 5 minutes) |
 | `scripts/check.py` | Safety check before publishing |
-| `scripts/digest.py` | RSS feed, and the weekly email (inactive until secrets are set) |
+| `scripts/digest.py` | RSS feed, and `site/data/digest.json` with the weekly email |
+| `scripts/summarize.py` | Turns each change into readable lines labelled Added, Modified or Removed |
+| `apps-script/` | Google Apps Script that sends the weekly email every Monday from a Google account, with a Gemini summary |
 | `scripts/notify.py` | Text of the GitHub Issue for new changes |
 | `.github/workflows/update.yml` | Schedule, checks, publishing |
 | `site/` | The website: `index.html`, `app.js`, `style.css`. Plain HTML/JS, no build step |
@@ -65,7 +67,8 @@ cd site && python -m http.server 8000      # open http://localhost:8000
 ```
 Do not commit the local `site/data`: run `git restore site/data` before committing, the workflow rebuilds it.
 
-**Turn on the weekly email:** create a dedicated Gmail account, enable 2-step verification, create an *app password*, then set the repository secrets `SMTP_USER`, `SMTP_PASSWORD` and `MAIL_TO` (comma-separated recipients). Test with Run workflow and "send_digest" ticked.
+**Weekly email:** sent every Monday by the Google Apps Script in [`apps-script/`](apps-script/README.md), from the Google account that set it up, with a short AI summary (Gemini) on top. Setup and handover are explained there.
+Alternative without AI: the workflow can send the same email through a dedicated Gmail account (secrets `SMTP_USER`, `SMTP_PASSWORD` with an *app password*, `MAIL_TO`; test with Run workflow and "send_digest" ticked). Use one of the two, not both.
 
 ## When something breaks
 
