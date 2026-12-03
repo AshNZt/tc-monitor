@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:10:45+00:00",
+ "generated_at": "2026-12-03T07:45:48+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -331,10 +331,10 @@
      "name": "Google Generative AI Services Acceptable Use Policy",
      "service": "Google Generative AI Services",
      "tracked_since": "2024-05-21T18:30:48Z",
-     "last_change": "2025-12-10T21:25:24+05:30",
-     "last_substantive_change": "2024-12-18T00:31:23Z",
-     "versions": 3,
-     "substantive_changes": 1,
+     "last_change": "2026-12-02T19:03:35Z",
+     "last_substantive_change": "2026-12-02T19:03:35Z",
+     "versions": 4,
+     "substantive_changes": 2,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/GenAI-versions/commits/main/Google%20Generative%20AI%20Services/Acceptable%20Use%20Policy.md",
      "current_url": "https://github.com/OpenTermsArchive/GenAI-versions/blob/main/Google%20Generative%20AI%20Services/Acceptable%20Use%20Policy.md"
@@ -429,10 +429,10 @@
      "name": "Facebook Community Guidelines",
      "service": "Facebook",
      "tracked_since": "2022-10-28T18:30:09Z",
-     "last_change": "2026-12-01T00:32:43Z",
-     "last_substantive_change": "2026-12-01T00:32:43Z",
-     "versions": 206,
-     "substantive_changes": 73,
+     "last_change": "2026-12-03T00:32:42Z",
+     "last_substantive_change": "2026-12-03T00:32:42Z",
+     "versions": 207,
+     "substantive_changes": 74,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Facebook/Community%20Guidelines.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Facebook/Community%20Guidelines.md"
@@ -568,10 +568,10 @@
      "name": "Instagram Community Guidelines",
      "service": "Instagram",
      "tracked_since": "2022-07-11T14:59:05Z",
-     "last_change": "2026-12-01T00:40:22Z",
-     "last_substantive_change": "2026-12-01T00:40:22Z",
-     "versions": 380,
-     "substantive_changes": 68,
+     "last_change": "2026-12-03T00:40:15Z",
+     "last_substantive_change": "2026-12-03T00:40:15Z",
+     "versions": 381,
+     "substantive_changes": 69,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Instagram/Community%20Guidelines.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Instagram/Community%20Guidelines.md"
@@ -663,10 +663,10 @@
      "name": "WhatsApp Privacy Policy",
      "service": "WhatsApp",
      "tracked_since": "2022-07-11T15:01:21Z",
-     "last_change": "2026-07-03T01:12:33Z",
-     "last_substantive_change": "2026-07-03T01:12:33Z",
-     "versions": 10,
-     "substantive_changes": 6,
+     "last_change": "2026-12-03T01:15:07Z",
+     "last_substantive_change": "2026-12-03T01:15:07Z",
+     "versions": 11,
+     "substantive_changes": 7,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/WhatsApp/Privacy%20Policy.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/WhatsApp/Privacy%20Policy.md"
@@ -818,40 +818,60 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-02T07:02:38Z",
+   "last_source_commit": "2026-12-03T07:02:51Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-02T07:02:38Z",
+   "last_source_commit": "2026-12-03T07:02:51Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-02T13:12:15Z",
+   "last_source_commit": "2026-12-03T07:02:51Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-02T01:29:07Z",
+   "last_source_commit": "2026-12-03T01:15:07Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-02T13:12:15Z",
+   "last_source_commit": "2026-12-03T01:06:26Z",
    "age_days": 0,
    "stale": false
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "effective": "2027-01-05",
+   "sentence": "Note: We are updating the Generative AI Prohibited Use Policy on 5 January 2027. See a preview of the updated policy.",
+   "link": "https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-GB&gl=IE",
+   "link_text": "preview of the updated policy",
+   "first_seen": "2026-12-02T19:03:35Z",
+   "date_history": [
+    {
+     "date": "2027-01-05",
+     "seen": "2026-12-02T19:03:35Z",
+     "change": "2026-12-02--google--google-generative-ai-services--acceptable-use-policy--0203c8b"
+    }
+   ],
+   "status": "upcoming",
+   "platform": "google",
+   "platform_name": "Google",
+   "doc_id": "google--google-generative-ai-services--acceptable-use-policy",
+   "document": "Google Generative AI Services Acceptable Use Policy"
+  }
+ ],
  "topics": [
   {
    "id": "ai",
