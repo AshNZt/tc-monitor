@@ -76,9 +76,10 @@ jobs:
         run: |
           # GitHub often starts scheduled runs hours late, so no fixed hour is checked:
           # the first scheduled run of each ISO week sends the digest, and
-          # site/data/digest-week.txt records the week so it is sent only once.
+          # state/digest-week.txt records the week so it is sent only once
+          # (not in site/data, which build.py deletes and rebuilds on every run).
           WEEK=$(date -u +%G-W%V)
-          LAST=$(cat site/data/digest-week.txt 2>/dev/null || true)
+          LAST=$(cat state/digest-week.txt 2>/dev/null || true)
           echo "This week: $WEEK, last digest: ${LAST:-never}"
           echo "week=$WEEK" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$WEEK" != "$LAST" ]; then
@@ -117,8 +118,9 @@ jobs:
       - name: Remember that this week's digest was sent
         if: steps.weekly.outputs.yes == 'true'
         run: |
-          echo "${{ steps.weekly.outputs.week }}" > site/data/digest-week.txt
-          git add site/data/digest-week.txt
+          mkdir -p state
+          echo "${{ steps.weekly.outputs.week }}" > state/digest-week.txt
+          git add state/digest-week.txt
           git commit -m "Weekly digest ${{ steps.weekly.outputs.week }}"
           for attempt in 1 2 3; do
             git pull --rebase origin main && git push && exit 0
