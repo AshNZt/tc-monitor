@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:21:50+00:00",
+ "generated_at": "2026-12-07T19:52:42+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -818,35 +818,35 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-06T19:02:56Z",
+   "last_source_commit": "2026-12-07T19:08:43Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-06T19:02:56Z",
+   "last_source_commit": "2026-12-07T19:08:43Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-06T19:02:56Z",
+   "last_source_commit": "2026-12-07T19:08:43Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-06T12:53:27Z",
+   "last_source_commit": "2026-12-07T13:07:10Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-06T13:04:44Z",
+   "last_source_commit": "2026-12-07T13:04:30Z",
    "age_days": 0,
    "stale": false
   }
