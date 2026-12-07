@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:46:59+00:00",
+ "generated_at": "2026-12-07T00:21:50+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -818,21 +818,21 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-06T07:02:57Z",
+   "last_source_commit": "2026-12-06T19:02:56Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-06T07:02:57Z",
+   "last_source_commit": "2026-12-06T19:02:56Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-06T13:04:44Z",
+   "last_source_commit": "2026-12-06T19:02:56Z",
    "age_days": 0,
    "stale": false
   },
