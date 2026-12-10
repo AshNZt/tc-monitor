@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:18:36+00:00",
+ "generated_at": "2026-12-10T07:42:21+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -163,12 +163,12 @@
      "name": "Trackers Policy",
      "service": "ChatGPT",
      "tracked_since": "2025-07-31T12:06:45Z",
-     "last_change": "2026-11-19T19:01:55Z",
-     "last_substantive_change": "2026-11-19T19:01:55Z",
-     "versions": 22,
-     "substantive_changes": 16,
+     "last_change": "2026-12-10T07:02:09Z",
+     "last_substantive_change": "2026-12-10T07:02:09Z",
+     "versions": 23,
+     "substantive_changes": 17,
      "declared_dates": [
-      "19 November 2026"
+      "9 December 2026"
      ],
      "history_url": "https://github.com/OpenTermsArchive/GenAI-versions/commits/main/ChatGPT/Trackers%20Policy.md",
      "current_url": "https://github.com/OpenTermsArchive/GenAI-versions/blob/main/ChatGPT/Trackers%20Policy.md"
@@ -818,21 +818,21 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-09T19:08:40Z",
+   "last_source_commit": "2026-12-10T07:03:17Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-09T19:08:40Z",
+   "last_source_commit": "2026-12-10T07:03:17Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-09T19:08:40Z",
+   "last_source_commit": "2026-12-10T07:03:17Z",
    "age_days": 0,
    "stale": false
   },
@@ -840,13 +840,13 @@
    "platform": "meta",
    "name": "Meta",
    "last_source_commit": "2026-12-09T01:19:10Z",
-   "age_days": 0,
+   "age_days": 1,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-09T13:09:47Z",
+   "last_source_commit": "2026-12-10T01:07:19Z",
    "age_days": 0,
    "stale": false
   }
