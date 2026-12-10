@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:42:21+00:00",
+ "generated_at": "2026-12-10T23:02:25+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -163,10 +163,10 @@
      "name": "Trackers Policy",
      "service": "ChatGPT",
      "tracked_since": "2025-07-31T12:06:45Z",
-     "last_change": "2026-12-10T07:02:09Z",
-     "last_substantive_change": "2026-12-10T07:02:09Z",
-     "versions": 23,
-     "substantive_changes": 17,
+     "last_change": "2026-12-10T19:01:52Z",
+     "last_substantive_change": "2026-12-10T19:01:52Z",
+     "versions": 24,
+     "substantive_changes": 18,
      "declared_dates": [
       "9 December 2026"
      ],
@@ -429,10 +429,10 @@
      "name": "Facebook Community Guidelines",
      "service": "Facebook",
      "tracked_since": "2022-10-28T18:30:09Z",
-     "last_change": "2026-12-03T00:32:42Z",
-     "last_substantive_change": "2026-12-03T00:32:42Z",
-     "versions": 207,
-     "substantive_changes": 74,
+     "last_change": "2026-12-10T00:32:51Z",
+     "last_substantive_change": "2026-12-10T00:32:51Z",
+     "versions": 208,
+     "substantive_changes": 75,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Facebook/Community%20Guidelines.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Facebook/Community%20Guidelines.md"
@@ -568,10 +568,10 @@
      "name": "Instagram Community Guidelines",
      "service": "Instagram",
      "tracked_since": "2022-07-11T14:59:05Z",
-     "last_change": "2026-12-03T00:40:15Z",
-     "last_substantive_change": "2026-12-03T00:40:15Z",
-     "versions": 381,
-     "substantive_changes": 69,
+     "last_change": "2026-12-10T00:40:22Z",
+     "last_substantive_change": "2026-12-10T00:40:22Z",
+     "versions": 382,
+     "substantive_changes": 70,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Instagram/Community%20Guidelines.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Instagram/Community%20Guidelines.md"
@@ -818,35 +818,35 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-10T07:03:17Z",
+   "last_source_commit": "2026-12-10T19:03:11Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-10T07:03:17Z",
+   "last_source_commit": "2026-12-10T19:03:11Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-10T07:03:17Z",
+   "last_source_commit": "2026-12-10T19:03:11Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-09T01:19:10Z",
-   "age_days": 1,
+   "last_source_commit": "2026-12-10T13:36:05Z",
+   "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-10T01:07:19Z",
+   "last_source_commit": "2026-12-10T13:06:26Z",
    "age_days": 0,
    "stale": false
   }
