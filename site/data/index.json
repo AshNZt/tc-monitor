@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:01:47+00:00",
+ "generated_at": "2026-12-15T02:06:38+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -344,9 +344,9 @@
      "name": "Google Generative AI Services Terms of Service",
      "service": "Google Generative AI Services",
      "tracked_since": "2024-05-21T18:30:50Z",
-     "last_change": "2026-11-19T19:03:53Z",
+     "last_change": "2026-12-14T19:03:41Z",
      "last_substantive_change": "2026-07-30T19:04:13Z",
-     "versions": 8,
+     "versions": 9,
      "substantive_changes": 3,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/GenAI-versions/commits/main/Google%20Generative%20AI%20Services/Terms%20of%20Service.md",
@@ -357,9 +357,9 @@
      "name": "Google Privacy Policy",
      "service": "Google",
      "tracked_since": "2020-07-29T14:30:20Z",
-     "last_change": "2026-12-11T00:43:02Z",
+     "last_change": "2026-12-14T12:43:09Z",
      "last_substantive_change": "2026-12-11T00:43:02Z",
-     "versions": 58,
+     "versions": 59,
      "substantive_changes": 28,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/contrib-versions/commits/main/Google/Privacy%20Policy.md",
@@ -370,9 +370,9 @@
      "name": "Google Terms of Service",
      "service": "Google",
      "tracked_since": "2020-07-29T14:30:20Z",
-     "last_change": "2026-11-19T12:41:10Z",
+     "last_change": "2026-12-14T12:43:11Z",
      "last_substantive_change": "2026-07-30T12:41:07Z",
-     "versions": 30,
+     "versions": 31,
      "substantive_changes": 13,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/contrib-versions/commits/main/Google/Terms%20of%20Service.md",
@@ -818,35 +818,35 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-14T07:02:29Z",
+   "last_source_commit": "2026-12-14T19:03:41Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-14T07:02:29Z",
+   "last_source_commit": "2026-12-14T19:03:41Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-14T07:02:29Z",
+   "last_source_commit": "2026-12-15T01:12:47Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-14T00:53:09Z",
+   "last_source_commit": "2026-12-15T00:52:48Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-14T01:05:44Z",
+   "last_source_commit": "2026-12-15T01:12:47Z",
    "age_days": 0,
    "stale": false
   }
