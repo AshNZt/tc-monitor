@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:06:38+00:00",
+ "generated_at": "2026-12-15T14:07:33+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -131,10 +131,10 @@
      "name": "Privacy Policy",
      "service": "ChatGPT",
      "tracked_since": "2024-02-20T18:30:04Z",
-     "last_change": "2026-09-22T19:00:30Z",
-     "last_substantive_change": "2026-08-25T07:00:23Z",
-     "versions": 21,
-     "substantive_changes": 9,
+     "last_change": "2026-12-15T07:00:24Z",
+     "last_substantive_change": "2026-12-15T07:00:24Z",
+     "versions": 22,
+     "substantive_changes": 10,
      "declared_dates": [
       "24 August 2026",
       "13 March 2026"
@@ -147,13 +147,13 @@
      "name": "Terms of Service",
      "service": "ChatGPT",
      "tracked_since": "2024-02-20T18:30:01Z",
-     "last_change": "2026-11-14T07:00:14Z",
-     "last_substantive_change": "2026-11-14T07:00:14Z",
-     "versions": 66,
-     "substantive_changes": 18,
+     "last_change": "2026-12-15T07:00:16Z",
+     "last_substantive_change": "2026-12-15T07:00:16Z",
+     "versions": 67,
+     "substantive_changes": 19,
      "declared_dates": [
       "16 January 2026",
-      "13 November 2026"
+      "14 December 2026"
      ],
      "history_url": "https://github.com/OpenTermsArchive/GenAI-versions/commits/main/ChatGPT/Terms%20of%20Service.md",
      "current_url": "https://github.com/OpenTermsArchive/GenAI-versions/blob/main/ChatGPT/Terms%20of%20Service.md"
@@ -273,9 +273,9 @@
      "name": "Terms of Service",
      "service": "Claude.ai",
      "tracked_since": "2025-08-01T00:32:05Z",
-     "last_change": "2026-11-13T19:02:05Z",
+     "last_change": "2026-12-15T07:02:05Z",
      "last_substantive_change": "2026-10-20T19:03:34Z",
-     "versions": 23,
+     "versions": 24,
      "substantive_changes": 5,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/GenAI-versions/commits/main/Claude.ai/Terms%20of%20Service.md",
@@ -818,35 +818,35 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-14T19:03:41Z",
+   "last_source_commit": "2026-12-15T07:02:49Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-14T19:03:41Z",
+   "last_source_commit": "2026-12-15T07:02:49Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-15T01:12:47Z",
+   "last_source_commit": "2026-12-15T13:15:18Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-15T00:52:48Z",
-   "age_days": 0,
+   "last_source_commit": "2026-12-13T13:07:21Z",
+   "age_days": 2,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-15T01:12:47Z",
+   "last_source_commit": "2026-12-15T13:15:18Z",
    "age_days": 0,
    "stale": false
   }
