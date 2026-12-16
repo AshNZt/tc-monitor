@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:28:17+00:00",
+ "generated_at": "2026-12-16T08:41:03+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -56,10 +56,10 @@
      "name": "Commercial Terms",
      "service": "ChatGPT",
      "tracked_since": "2025-07-31T12:06:07Z",
-     "last_change": "2026-08-18T19:01:23Z",
-     "last_substantive_change": "2026-05-18T07:01:00Z",
-     "versions": 13,
-     "substantive_changes": 4,
+     "last_change": "2026-12-16T07:01:16Z",
+     "last_substantive_change": "2026-12-16T07:01:16Z",
+     "versions": 14,
+     "substantive_changes": 5,
      "declared_dates": [
       "1 December 2025"
      ],
@@ -131,9 +131,9 @@
      "name": "Privacy Policy",
      "service": "ChatGPT",
      "tracked_since": "2024-02-20T18:30:04Z",
-     "last_change": "2026-12-15T19:00:24Z",
+     "last_change": "2026-12-16T07:00:23Z",
      "last_substantive_change": "2026-12-15T19:00:24Z",
-     "versions": 23,
+     "versions": 24,
      "substantive_changes": 11,
      "declared_dates": [
       "24 August 2026",
@@ -818,21 +818,21 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-15T19:03:05Z",
+   "last_source_commit": "2026-12-16T07:02:41Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-15T19:03:05Z",
+   "last_source_commit": "2026-12-16T07:02:41Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-16T01:14:35Z",
+   "last_source_commit": "2026-12-16T07:02:41Z",
    "age_days": 0,
    "stale": false
   },
