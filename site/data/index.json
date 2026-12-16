@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:07:33+00:00",
+ "generated_at": "2026-12-16T02:28:17+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -131,10 +131,10 @@
      "name": "Privacy Policy",
      "service": "ChatGPT",
      "tracked_since": "2024-02-20T18:30:04Z",
-     "last_change": "2026-12-15T07:00:24Z",
-     "last_substantive_change": "2026-12-15T07:00:24Z",
-     "versions": 22,
-     "substantive_changes": 10,
+     "last_change": "2026-12-15T19:00:24Z",
+     "last_substantive_change": "2026-12-15T19:00:24Z",
+     "versions": 23,
+     "substantive_changes": 11,
      "declared_dates": [
       "24 August 2026",
       "13 March 2026"
@@ -581,10 +581,10 @@
      "name": "Instagram Content Monetisation Policy",
      "service": "Instagram",
      "tracked_since": "2025-10-23T12:34:26Z",
-     "last_change": "2026-09-03T00:52:00Z",
-     "last_substantive_change": "2026-08-29T12:48:18Z",
-     "versions": 106,
-     "substantive_changes": 3,
+     "last_change": "2026-12-16T00:47:30Z",
+     "last_substantive_change": "2026-12-16T00:47:30Z",
+     "versions": 107,
+     "substantive_changes": 4,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Instagram/Content%20Monetisation%20Policy.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Instagram/Content%20Monetisation%20Policy.md"
@@ -818,35 +818,35 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-15T07:02:49Z",
+   "last_source_commit": "2026-12-15T19:03:05Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-15T07:02:49Z",
+   "last_source_commit": "2026-12-15T19:03:05Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-15T13:15:18Z",
+   "last_source_commit": "2026-12-16T01:14:35Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-13T13:07:21Z",
-   "age_days": 2,
+   "last_source_commit": "2026-12-16T01:31:01Z",
+   "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-15T13:15:18Z",
+   "last_source_commit": "2026-12-16T01:14:35Z",
    "age_days": 0,
    "stale": false
   }
