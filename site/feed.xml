@@ -5,7 +5,23 @@
   <link>https://ashnzt.github.io/tc-monitor/</link>
   <description>Text changes to the terms and policies of major technology platforms.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 00:21:28 -0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 13:27:44 -0000</lastBuildDate>
+  <item>
+    <title>OpenAI · Acceptable Use Policy</title>
+    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-17--openai--acceptable-use-policy--2aee2d7</link>
+    <guid isPermaLink="false">2026-12-17--openai--acceptable-use-policy--2aee2d7</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:36 +0000</pubDate>
+    <category>OpenAI</category>
+    <description>Effective: 20 November 2026 Sections: 5. Circumventing Restrictions and Safeguards, Content co-authored with the OpenAI API, Usage policies, Using ChatGPT agent in line with our policies. </description>
+  </item>
+  <item>
+    <title>OpenAI · Privacy Policy</title>
+    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-17--openai--privacy-policy--0a9bb37</link>
+    <guid isPermaLink="false">2026-12-17--openai--privacy-policy--0a9bb37</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:22 +0000</pubDate>
+    <category>OpenAI</category>
+    <description>Sections: Europe privacy policy, How your data is used to improve model performance. </description>
+  </item>
   <item>
     <title>OpenAI · Terms of Service</title>
     <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-16--openai--terms-of-service--f69e775</link>
@@ -389,22 +405,6 @@
     <pubDate>Tue, 15 Sep 2026 00:42:43 +0000</pubDate>
     <category>Apple</category>
     <description>Sections: Welcome to iCloud. THIS LEGAL AGREEMENT BETWEEN YOU AND APPLE (THE “AGREEMENT”) GOVERNS THE USE OF YOUR APPLE ACCOUNT AND THE iCLOUD PRODUCT, SOFTWARE, SERVICES, AND WEBSITES (COLLECTIVELY REFERRED TO AS THE “SERVICE”). IT IS IMPORTANT THAT YOU READ AND UNDER</description>
-  </item>
-  <item>
-    <title>Anthropic · Privacy Policy</title>
-    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-09-11--anthropic--privacy-policy--b4da160</link>
-    <guid isPermaLink="false">2026-09-11--anthropic--privacy-policy--b4da160</guid>
-    <pubDate>Fri, 11 Sep 2026 19:02:29 +0000</pubDate>
-    <category>Anthropic</category>
-    <description>Effective September 10, 2026Previous Version Sections: Privacy Policy, Supplemental Disclosures for Residents of the Republic of Korea. </description>
-  </item>
-  <item>
-    <title>Meta · Instagram Community Guidelines</title>
-    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-09-11--meta--instagram--community-guidelines--6af8e87</link>
-    <guid isPermaLink="false">2026-09-11--meta--instagram--community-guidelines--6af8e87</guid>
-    <pubDate>Fri, 11 Sep 2026 12:40:49 +0000</pubDate>
-    <category>Meta</category>
-    <description>Sections: Authentic Identity Representation. Policy Changes: We may require you to verify your identity to access or continue using certain products and features. If verification is not completed, we may take actions including but not limited to - restricting access or permanently dis</description>
   </item>
 </channel>
 </rss>
