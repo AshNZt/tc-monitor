@@ -5,7 +5,15 @@
   <link>https://ashnzt.github.io/tc-monitor/</link>
   <description>Text changes to the terms and policies of major technology platforms.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 13:27:44 -0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 22:18:08 -0000</lastBuildDate>
+  <item>
+    <title>OpenAI · Acceptable Use Policy</title>
+    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-17--openai--acceptable-use-policy--c78cdef</link>
+    <guid isPermaLink="false">2026-12-17--openai--acceptable-use-policy--c78cdef</guid>
+    <pubDate>Thu, 17 Dec 2026 19:00:37 +0000</pubDate>
+    <category>OpenAI</category>
+    <description>Effective: 17 December 2026 Sections: Monthly Update, Usage policies, What to know about the Sora discontinuation. </description>
+  </item>
   <item>
     <title>OpenAI · Acceptable Use Policy</title>
     <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-17--openai--acceptable-use-policy--2aee2d7</link>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 21 Sep 2026 19:00:17 +0000</pubDate>
     <category>OpenAI</category>
     <description>Sections: 13. Financial Plugins and ChatGPT for Financial Services, Business use of the Services addendum. Your use of Financial Services, including third-party data and content, is subject to the Financial Services Terms, including applicable data partner terms, disclaimers, and restrictions on use and redistribution. Your use of credit score s</description>
-  </item>
-  <item>
-    <title>Apple · iCloud Terms of Service</title>
-    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-09-15--apple--icloud--terms-of-service--c215b18</link>
-    <guid isPermaLink="false">2026-09-15--apple--icloud--terms-of-service--c215b18</guid>
-    <pubDate>Tue, 15 Sep 2026 00:42:43 +0000</pubDate>
-    <category>Apple</category>
-    <description>Sections: Welcome to iCloud. THIS LEGAL AGREEMENT BETWEEN YOU AND APPLE (THE “AGREEMENT”) GOVERNS THE USE OF YOUR APPLE ACCOUNT AND THE iCLOUD PRODUCT, SOFTWARE, SERVICES, AND WEBSITES (COLLECTIVELY REFERRED TO AS THE “SERVICE”). IT IS IMPORTANT THAT YOU READ AND UNDER</description>
   </item>
 </channel>
 </rss>
