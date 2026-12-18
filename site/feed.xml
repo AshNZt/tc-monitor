@@ -5,7 +5,15 @@
   <link>https://ashnzt.github.io/tc-monitor/</link>
   <description>Text changes to the terms and policies of major technology platforms.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 17 Dec 2026 22:18:08 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:00:58 -0000</lastBuildDate>
+  <item>
+    <title>OpenAI · Acceptable Use Policy</title>
+    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-18--openai--acceptable-use-policy--d94555c</link>
+    <guid isPermaLink="false">2026-12-18--openai--acceptable-use-policy--d94555c</guid>
+    <pubDate>Fri, 18 Dec 2026 07:00:33 +0000</pubDate>
+    <category>OpenAI</category>
+    <description>Sections: 5. Circumventing Restrictions and Safeguards. We are monitoring recovery from an issue affecting our services. View incident</description>
+  </item>
   <item>
     <title>OpenAI · Acceptable Use Policy</title>
     <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-17--openai--acceptable-use-policy--c78cdef</link>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 29 Sep 2026 07:00:46 +0000</pubDate>
     <category>OpenAI</category>
     <description>Sections: 1. Apps. 1.1 Access. We may: (a) access and use your API to enable your App within the Services; and (b) allow end users of the Services (“Users”) and our employees and contractors to access and use your App to retrieve information or take action on</description>
-  </item>
-  <item>
-    <title>OpenAI · Terms of Service</title>
-    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-09-21--openai--terms-of-service--c4e3ee7</link>
-    <guid isPermaLink="false">2026-09-21--openai--terms-of-service--c4e3ee7</guid>
-    <pubDate>Mon, 21 Sep 2026 19:00:17 +0000</pubDate>
-    <category>OpenAI</category>
-    <description>Sections: 13. Financial Plugins and ChatGPT for Financial Services, Business use of the Services addendum. Your use of Financial Services, including third-party data and content, is subject to the Financial Services Terms, including applicable data partner terms, disclaimers, and restrictions on use and redistribution. Your use of credit score s</description>
   </item>
 </channel>
 </rss>
