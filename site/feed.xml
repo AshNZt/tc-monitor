@@ -5,7 +5,15 @@
   <link>https://ashnzt.github.io/tc-monitor/</link>
   <description>Text changes to the terms and policies of major technology platforms.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 13:00:58 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 22:11:08 -0000</lastBuildDate>
+  <item>
+    <title>OpenAI · Acceptable Use Policy</title>
+    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-18--openai--acceptable-use-policy--7a2a7ba</link>
+    <guid isPermaLink="false">2026-12-18--openai--acceptable-use-policy--7a2a7ba</guid>
+    <pubDate>Fri, 18 Dec 2026 19:00:37 +0000</pubDate>
+    <category>OpenAI</category>
+    <description>Effective: 17 December 2026 Previous version Sections: 5. Circumventing Restrictions and Safeguards, Changelog, Usage policies, What to know about the Sora discontinuation. </description>
+  </item>
   <item>
     <title>OpenAI · Acceptable Use Policy</title>
     <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-18--openai--acceptable-use-policy--d94555c</link>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 29 Sep 2026 19:00:16 +0000</pubDate>
     <category>OpenAI</category>
     <description>Sections: 13. Financial Plugins and ChatGPT for Financial Services, Business use of the Services addendum. (a) Responsibility. You decide how to use dots and related agentic features, including what access, authority, and instructions you give them. You are responsible for actions they take and content they share on your behalf.</description>
-  </item>
-  <item>
-    <title>OpenAI · Developer Terms</title>
-    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-09-29--openai--developer-terms--0157a72</link>
-    <guid isPermaLink="false">2026-09-29--openai--developer-terms--0157a72</guid>
-    <pubDate>Tue, 29 Sep 2026 07:00:46 +0000</pubDate>
-    <category>OpenAI</category>
-    <description>Sections: 1. Apps. 1.1 Access. We may: (a) access and use your API to enable your App within the Services; and (b) allow end users of the Services (“Users”) and our employees and contractors to access and use your App to retrieve information or take action on</description>
   </item>
 </channel>
 </rss>

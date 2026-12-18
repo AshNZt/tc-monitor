@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:58:14+00:00",
+ "generated_at": "2026-12-18T22:08:46+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -23,10 +23,10 @@
      "name": "Acceptable Use Policy",
      "service": "ChatGPT",
      "tracked_since": "2024-02-20T18:30:08Z",
-     "last_change": "2026-12-18T07:00:33Z",
-     "last_substantive_change": "2026-12-18T07:00:33Z",
-     "versions": 31,
-     "substantive_changes": 16,
+     "last_change": "2026-12-18T19:00:37Z",
+     "last_substantive_change": "2026-12-18T19:00:37Z",
+     "versions": 32,
+     "substantive_changes": 17,
      "declared_dates": [
       "17 December 2026",
       "July 17, 2025",
@@ -162,12 +162,12 @@
      "name": "Trackers Policy",
      "service": "ChatGPT",
      "tracked_since": "2025-07-31T12:06:45Z",
-     "last_change": "2026-12-10T19:01:52Z",
+     "last_change": "2026-12-18T19:01:47Z",
      "last_substantive_change": "2026-12-10T19:01:52Z",
-     "versions": 24,
+     "versions": 25,
      "substantive_changes": 18,
      "declared_dates": [
-      "9 December 2026"
+      "18 December 2026"
      ],
      "history_url": "https://github.com/OpenTermsArchive/GenAI-versions/commits/main/ChatGPT/Trackers%20Policy.md",
      "current_url": "https://github.com/OpenTermsArchive/GenAI-versions/blob/main/ChatGPT/Trackers%20Policy.md"
@@ -817,40 +817,66 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-18T07:06:55Z",
+   "last_source_commit": "2026-12-18T19:08:54Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-18T07:06:55Z",
+   "last_source_commit": "2026-12-18T19:08:54Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-18T07:06:55Z",
+   "last_source_commit": "2026-12-18T19:08:54Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-17T01:06:48Z",
-   "age_days": 1,
+   "last_source_commit": "2026-12-18T12:56:09Z",
+   "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-18T01:16:47Z",
+   "last_source_commit": "2026-12-18T13:07:24Z",
    "age_days": 0,
    "stale": false
   }
  ],
  "upcoming": [
+  {
+   "effective": "2026-11-20",
+   "sentence": "21/10/2026: We’ve updated our Usage Policies to clarify restrictions on using OpenAI models and outputs to train other models. We’ve also clarified protections for children and teenagers and requirements for high-stakes uses. The update also incorporates our existing national security principles and sets out approval requirements for national security and law enforcement uses, as well as for model",
+   "link": null,
+   "link_text": null,
+   "first_seen": null,
+   "date_history": [],
+   "status": "in_force",
+   "platform": "openai",
+   "platform_name": "OpenAI",
+   "doc_id": "openai--acceptable-use-policy",
+   "document": "Acceptable Use Policy"
+  },
+  {
+   "effective": "2026-12-17",
+   "sentence": "17/12/2026: We’ve updated our Usage Policies to prohibit using our services to develop or improve attacks on cryptography widely used to protect real-world systems, including mathematical work that directly and materially advances such attacks, even if no system has been compromised. This change is effective from 17 December 2026.",
+   "link": null,
+   "link_text": null,
+   "first_seen": null,
+   "date_history": [],
+   "status": "in_force",
+   "platform": "openai",
+   "platform_name": "OpenAI",
+   "doc_id": "openai--acceptable-use-policy",
+   "document": "Acceptable Use Policy"
+  },
   {
    "effective": "2027-01-05",
    "sentence": "Note: We are updating the Generative AI Prohibited Use Policy on 5 January 2027. See a preview of the updated policy.",
