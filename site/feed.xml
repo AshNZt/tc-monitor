@@ -5,7 +5,15 @@
   <link>https://ashnzt.github.io/tc-monitor/</link>
   <description>Text changes to the terms and policies of major technology platforms.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 19 Dec 2026 12:32:01 -0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 21:30:16 -0000</lastBuildDate>
+  <item>
+    <title>OpenAI · Trackers Policy</title>
+    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-19--openai--trackers-policy--eb40c57</link>
+    <guid isPermaLink="false">2026-12-19--openai--trackers-policy--eb40c57</guid>
+    <pubDate>Sat, 19 Dec 2026 19:01:43 +0000</pubDate>
+    <category>OpenAI</category>
+    <description>Sections: Analytics cookies, Marketing performance cookies. OpenAI oai-content-analytics-id 30 days Analytics developers.openai.com / learn.chatgpt.com</description>
+  </item>
   <item>
     <title>OpenAI · Acceptable Use Policy</title>
     <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-19--openai--acceptable-use-policy--1020fea</link>
@@ -397,14 +405,6 @@
     <pubDate>Tue, 06 Oct 2026 07:02:15 +0000</pubDate>
     <category>Anthropic</category>
     <description>Sections: Schedule 4 - Subprocessors. Logo for Google Cloud Platform / / Google Cloud Platform • Cloud infrastructure / / Worldwide / / Products: All Products</description>
-  </item>
-  <item>
-    <title>Meta · Facebook Commercial Terms</title>
-    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-10-01--meta--facebook--commercial-terms--c2e2067</link>
-    <guid isPermaLink="false">2026-10-01--meta--facebook--commercial-terms--c2e2067</guid>
-    <pubDate>Thu, 01 Oct 2026 00:31:58 +0000</pubDate>
-    <category>Meta</category>
-    <description>We&#x27;re updating the Meta Commercial Terms. These updates will go into effect on October 30, 2026. Read the updated Terms . </description>
   </item>
 </channel>
 </rss>
