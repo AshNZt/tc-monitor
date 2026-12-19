@@ -5,7 +5,15 @@
   <link>https://ashnzt.github.io/tc-monitor/</link>
   <description>Text changes to the terms and policies of major technology platforms.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 22:11:08 -0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 12:32:01 -0000</lastBuildDate>
+  <item>
+    <title>OpenAI · Acceptable Use Policy</title>
+    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-19--openai--acceptable-use-policy--1020fea</link>
+    <guid isPermaLink="false">2026-12-19--openai--acceptable-use-policy--1020fea</guid>
+    <pubDate>Sat, 19 Dec 2026 07:00:36 +0000</pubDate>
+    <category>OpenAI</category>
+    <description>Sections: Related articles. [Retiring GPT-4o and other ChatGPT models</description>
+  </item>
   <item>
     <title>OpenAI · Acceptable Use Policy</title>
     <link>https://ashnzt.github.io/tc-monitor/#/change/2026-12-18--openai--acceptable-use-policy--7a2a7ba</link>
@@ -397,14 +405,6 @@
     <pubDate>Thu, 01 Oct 2026 00:31:58 +0000</pubDate>
     <category>Meta</category>
     <description>We&#x27;re updating the Meta Commercial Terms. These updates will go into effect on October 30, 2026. Read the updated Terms . </description>
-  </item>
-  <item>
-    <title>OpenAI · Terms of Service</title>
-    <link>https://ashnzt.github.io/tc-monitor/#/change/2026-09-29--openai--terms-of-service--ab436fe</link>
-    <guid isPermaLink="false">2026-09-29--openai--terms-of-service--ab436fe</guid>
-    <pubDate>Tue, 29 Sep 2026 19:00:16 +0000</pubDate>
-    <category>OpenAI</category>
-    <description>Sections: 13. Financial Plugins and ChatGPT for Financial Services, Business use of the Services addendum. (a) Responsibility. You decide how to use dots and related agentic features, including what access, authority, and instructions you give them. You are responsible for actions they take and content they share on your behalf.</description>
   </item>
 </channel>
 </rss>
