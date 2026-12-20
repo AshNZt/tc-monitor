@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:34:32+00:00",
+ "generated_at": "2026-12-20T21:44:25+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -23,9 +23,9 @@
      "name": "Acceptable Use Policy",
      "service": "ChatGPT",
      "tracked_since": "2024-02-20T18:30:08Z",
-     "last_change": "2026-12-20T07:00:33Z",
+     "last_change": "2026-12-20T19:00:34Z",
      "last_substantive_change": "2026-12-19T07:00:36Z",
-     "versions": 35,
+     "versions": 36,
      "substantive_changes": 18,
      "declared_dates": [
       "17 December 2026",
@@ -817,21 +817,21 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-20T07:02:48Z",
+   "last_source_commit": "2026-12-20T19:01:29Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-20T07:02:48Z",
+   "last_source_commit": "2026-12-20T19:01:29Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-20T07:02:48Z",
+   "last_source_commit": "2026-12-20T19:01:29Z",
    "age_days": 0,
    "stale": false
   },
@@ -845,7 +845,7 @@
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-20T01:28:53Z",
+   "last_source_commit": "2026-12-20T13:06:36Z",
    "age_days": 0,
    "stale": false
   }
