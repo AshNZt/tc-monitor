@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:44:25+00:00",
+ "generated_at": "2026-12-21T15:43:36+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -817,53 +817,40 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2026-12-20T19:01:29Z",
+   "last_source_commit": "2026-12-21T07:01:30Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2026-12-20T19:01:29Z",
+   "last_source_commit": "2026-12-21T07:01:30Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2026-12-20T19:01:29Z",
+   "last_source_commit": "2026-12-21T13:12:04Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2026-12-19T01:18:41Z",
-   "age_days": 1,
+   "last_source_commit": "2026-12-21T12:53:27Z",
+   "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2026-12-20T13:06:36Z",
+   "last_source_commit": "2026-12-21T13:12:04Z",
    "age_days": 0,
    "stale": false
   }
  ],
  "upcoming": [
-  {
-   "effective": "2026-11-20",
-   "sentence": "21/10/2026: We’ve updated our Usage Policies to clarify restrictions on using OpenAI models and outputs to train other models. We’ve also clarified protections for children and teenagers and requirements for high-stakes uses. The update also incorporates our existing national security principles and sets out approval requirements for national security and law enforcement uses, as well as for model",
-   "link": null,
-   "link_text": null,
-   "first_seen": null,
-   "date_history": [],
-   "status": "in_force",
-   "platform": "openai",
-   "platform_name": "OpenAI",
-   "doc_id": "openai--acceptable-use-policy",
-   "document": "Acceptable Use Policy"
-  },
   {
    "effective": "2026-12-17",
    "sentence": "17/12/2026: We’ve updated our Usage Policies to prohibit using our services to develop or improve attacks on cryptography widely used to protect real-world systems, including mathematical work that directly and materially advances such attacks, even if no system has been compromised. This change is effective from 17 December 2026.",
