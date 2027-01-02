@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:50:10+00:00",
+ "generated_at": "2027-01-02T13:53:22+00:00",
  "author": {
   "name": "Alessandro Morigi",
   "url": "https://github.com/AshNZt"
@@ -23,9 +23,9 @@
      "name": "Acceptable Use Policy",
      "service": "ChatGPT",
      "tracked_since": "2024-02-20T18:30:08Z",
-     "last_change": "2027-01-01T07:00:35Z",
+     "last_change": "2027-01-02T07:00:33Z",
      "last_substantive_change": "2026-12-19T07:00:36Z",
-     "versions": 52,
+     "versions": 53,
      "substantive_changes": 18,
      "declared_dates": [
       "17 December 2026",
@@ -428,10 +428,10 @@
      "name": "Facebook Community Guidelines",
      "service": "Facebook",
      "tracked_since": "2022-10-28T18:30:09Z",
-     "last_change": "2026-12-10T00:32:51Z",
-     "last_substantive_change": "2026-12-10T00:32:51Z",
-     "versions": 208,
-     "substantive_changes": 75,
+     "last_change": "2027-01-02T00:32:43Z",
+     "last_substantive_change": "2027-01-02T00:32:43Z",
+     "versions": 209,
+     "substantive_changes": 76,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Facebook/Community%20Guidelines.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Facebook/Community%20Guidelines.md"
@@ -567,10 +567,10 @@
      "name": "Instagram Community Guidelines",
      "service": "Instagram",
      "tracked_since": "2022-07-11T14:59:05Z",
-     "last_change": "2026-12-10T00:40:22Z",
-     "last_substantive_change": "2026-12-10T00:40:22Z",
-     "versions": 382,
-     "substantive_changes": 70,
+     "last_change": "2027-01-02T00:40:06Z",
+     "last_substantive_change": "2027-01-02T00:40:06Z",
+     "versions": 383,
+     "substantive_changes": 71,
      "declared_dates": [],
      "history_url": "https://github.com/OpenTermsArchive/pga-versions/commits/main/Instagram/Community%20Guidelines.md",
      "current_url": "https://github.com/OpenTermsArchive/pga-versions/blob/main/Instagram/Community%20Guidelines.md"
@@ -817,35 +817,35 @@
   {
    "platform": "openai",
    "name": "OpenAI",
-   "last_source_commit": "2027-01-01T19:01:27Z",
+   "last_source_commit": "2027-01-02T07:02:39Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "anthropic",
    "name": "Anthropic",
-   "last_source_commit": "2027-01-01T19:01:27Z",
+   "last_source_commit": "2027-01-02T07:02:39Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "google",
    "name": "Google",
-   "last_source_commit": "2027-01-01T19:01:27Z",
+   "last_source_commit": "2027-01-02T13:07:32Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "meta",
    "name": "Meta",
-   "last_source_commit": "2027-01-01T13:06:22Z",
+   "last_source_commit": "2027-01-02T13:03:40Z",
    "age_days": 0,
    "stale": false
   },
   {
    "platform": "apple",
    "name": "Apple",
-   "last_source_commit": "2027-01-01T13:06:58Z",
+   "last_source_commit": "2027-01-02T13:07:32Z",
    "age_days": 0,
    "stale": false
   }
